@@ -1,21 +1,28 @@
 # TypeForge
 
-Free typing tutor that runs fully in the browser (no server, no build step).
+TypeForge is a free browser-based typing tutor for people learning touch typing and programmers practicing punctuation and code. It runs as a static site with no account, server, or build step.
 
-- **Today**: daily 5-task plan with streak
-- **Course**: 41 lessons in 7 chapters, auto check marks
-- **Speed ladder**: 21 levels, 20 to 100 WPM, with a ghost caret
-- **Special keys**: trainer for all 32 symbols (US and UK layouts)
-- **Practice**: weak keys, slow pairs, coder banks (JS, React, Node, SQL, HTML, CSS, Git...), 15 full-keyboard paragraphs (English and Hinglish), your own code
-- **Speed test, Game, Progress** (chart, mistake map, backup)
+## Quick start
 
-## Run locally
+Clone the repository and open `index.html` in a browser.
 
-Just open `index.html` in a browser. (Or: `python3 -m http.server` and open http://localhost:8000)
+```sh
+git clone https://github.com/subhash202122/typeforge.git
+cd typeforge
+```
 
+You can also run `python3 -m http.server 8000` from the project directory and open `http://localhost:8000`.
 
+On your first visit, try **Course** for guided lessons, **Special keys** for punctuation, or **Speed test** to measure your starting speed and accuracy.
 
-Other free options: drag the folder into Netlify Drop, or import the repo in Vercel / Cloudflare Pages.
+## What's included
+
+- **Today** — a daily five-task plan and a practice streak.
+- **Course** — 41 lessons across seven chapters.
+- **Speed ladder** — 21 levels from 20 to 100 WPM, with an optional pace caret.
+- **Special keys** — practice for 32 symbols on US and UK keyboard layouts.
+- **Practice** — weak keys, slow key pairs, English and Hinglish passages, and code samples for JavaScript, React, Node.js, SQL, HTML, CSS, and Git. You can paste your own practice text or code.
+- **Speed test, Game, and Progress** — measure speed and accuracy, practice with a falling-word game, and review your results and common mistakes.
 
 ## Project structure
 
@@ -44,3 +51,11 @@ The scripts are plain classic scripts, loaded in the order shown in `index.html`
 - Progress is saved in the browser (`localStorage`) per website address. If you move the site to a new
   address, use **Progress > Backup > Export** first and **Import** on the new one.
 - Fonts (Manrope, JetBrains Mono) load from Google Fonts; without internet the app falls back to system fonts.
+
+## Feedback and contributions
+
+If a lesson, layout, or key behaves unexpectedly, [open an issue](https://github.com/subhash202122/typeforge/issues) with your browser, keyboard layout, and steps to reproduce it. For a pull request that changes a drill or key mapping, test that flow in the browser and describe what you checked.
+
+## License
+
+[MIT](LICENSE)
